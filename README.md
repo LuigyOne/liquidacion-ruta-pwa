@@ -4,13 +4,7 @@
 
   <h1>🚚 Liquidación Diaria de Ruta (PWA)</h1>
 
-  <p>
-
-    <strong>Aplicación Web Progresiva (Mobile-First) y Panel Administrativo para el control de inventario valorizado en ruta, cuadre de caja diario, cartera y generación automática de comprobantes PDF.</strong>
-
-  </p>
-
-
+  <p><strong>Aplicación Web Progresiva (Mobile-First) y Panel Administrativo para el control de inventario valorizado en ruta, cuadre de caja diario, cartera y generación automática de comprobantes PDF.</strong></p>
 
   <p>
 
@@ -188,7 +182,7 @@ Diferencia de Caja    = Efectivo Físico Entregado - Efectivo Teórico
 
    ```bash
 
-   git clone https://github.com/TU-USUARIO/liquidacion-ruta-pwa.git
+   git clone https://github.com/LuigyOne/liquidacion-ruta-pwa.git
 
    cd liquidacion-ruta-pwa
 
@@ -242,4 +236,4 @@ Diferencia de Caja    = Efectivo Físico Entregado - Efectivo Teórico
 
 
 
-Distribuido bajo la licencia **MIT**. Consulta el archivo `LICENSE` para más información.
+Distribuido bajo la licencia **MIT**.
